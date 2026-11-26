@@ -25,4 +25,4 @@ Repositories are public and can be cloned without GitHub authentication. The ini
 
 Each submodule records a specific child commit. Commit and push changes inside the child repository first, then commit and push its updated reference in this parent. An ordinary recursive clone checks submodules out at their recorded commits; create a work branch before editing them.
 
-The medical IoT platform targets local implementation first. Stage 2 documents both local and future cloud architecture; application implementation and any cloud deployment require separate approval.
+The medical IoT platform targets local implementation first. Stage 2 documents local and future cloud architecture. Stage 3 adds a locked Python foundation, event validators, service scaffolds and measured local MQTT feasibility up to 1,000 clients. Domain services, Stage 4 onward and any cloud deployment require separate approval.
