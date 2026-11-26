@@ -2,7 +2,7 @@
 
 - Read the project README and applicable AGENTS.md before changing files.
 - Respect the user's approved scope. Explain proposed actions and obtain permission before starting each new stage; approval for a stage covers its described actions.
-- Do not begin the medical IoT project's Stage 2 until the user explicitly approves it.
+- The medical IoT project has Stage 2 documentation approval, including local and future cloud architecture. Stage 3 and later stages require explicit permission.
 - Keep credentials, private keys, local environment files, generated data, and patient data out of Git.
 - Preserve existing files and user changes. Do not rename projects without permission.
 - Use short-lived work branches and focused commits. Review staged changes before committing.
