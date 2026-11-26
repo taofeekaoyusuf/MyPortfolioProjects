@@ -1,0 +1,30 @@
+[submodule "cicd-devsecops-kubernetes-pipeline"]
+	path = cicd-devsecops-kubernetes-pipeline
+	url = https://github.com/TaofeekAO/cicd-devsecops-kubernetes-pipeline.git
+[submodule "cloud-native-observability-platform"]
+	path = cloud-native-observability-platform
+	url = https://github.com/TaofeekAO/cloud-native-observability-platform.git
+[submodule "disaster-recovery-and-kubernetes-chaos-engineering"]
+	path = disaster-recovery-and-kubernetes-chaos-engineering
+	url = https://github.com/TaofeekAO/disaster-recovery-and-kubernetes-chaos-engineering.git
+[submodule "gitops-based-kubernetes-deployment-with-argocd"]
+	path = gitops-based-kubernetes-deployment-with-argocd
+	url = https://github.com/TaofeekAO/gitops-based-kubernetes-deployment-with-argocd.git
+[submodule "high-availability-kubernetes-architectural-platform"]
+	path = high-availability-kubernetes-architectural-platform
+	url = https://github.com/TaofeekAO/high-availability-kubernetes-architectural-platform.git
+[submodule "medical-iot-edge-to-cloud-platform"]
+	path = medical-iot-edge-to-cloud-platform
+	url = https://github.com/TaofeekAO/medical-iot-edge-to-cloud-platform.git
+[submodule "medical-iot-load-testing"]
+	path = medical-iot-load-testing
+	url = https://github.com/TaofeekAO/medical-iot-load-testing.git
+[submodule "production-grade-kuberetes-platform-with-terraform"]
+	path = production-grade-kuberetes-platform-with-terraform
+	url = https://github.com/TaofeekAO/production-grade-kuberetes-platform-with-terraform.git
+[submodule "resilient-messaging-and-iot-event-processing"]
+	path = resilient-messaging-and-iot-event-processing
+	url = https://github.com/TaofeekAO/resilient-messaging-and-iot-event-processing.git
+[submodule "secure-iot-device identitiy-and-certificate-management"]
+	path = secure-iot-device identitiy-and-certificate-management
+	url = https://github.com/TaofeekAO/secure-iot-device-identitiy-and-certificate-management.git
