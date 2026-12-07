@@ -2,7 +2,7 @@
 
 - Read the project README and applicable AGENTS.md before changing files.
 - Respect the user's approved scope. Explain proposed actions and obtain permission before starting each new stage; approval for a stage covers its described actions.
-- The medical IoT project has completed approved Stage 5 deterministic simulation, bounded source spooling and local TLS replay/reconnection tests. Stage 6 and later stages require explicit permission; cloud deployment remains unapproved.
+- The medical IoT project has completed approved Stage 6 gateway validation, bounded Redis Streams admission and MQTT acknowledgement/recovery tests. Stage 7 and later stages require explicit permission; cloud deployment remains unapproved.
 - Keep credentials, private keys, local environment files, generated data, and patient data out of Git.
 - Preserve existing files and user changes. Do not rename projects without permission.
 - Use short-lived work branches and focused commits. Review staged changes before committing.
