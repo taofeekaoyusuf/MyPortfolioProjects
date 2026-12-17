@@ -10,6 +10,8 @@ A simulated infusion pump retries telemetry after a network interruption. Follow
 
 [Capacity measurements](https://github.com/taofeekaoyusuf/medical-iot-edge-to-cloud-platform/blob/docs/stage-15-walkthrough/docs/evidence/stage14.md) distinguish 50,000 simultaneous authenticated connections across ten brokers from the separate end-to-end Python test with up to 50 pumps.
 
+[Smoke and recovery retest](https://github.com/taofeekaoyusuf/medical-iot-edge-to-cloud-platform/blob/docs/stage-15-walkthrough/docs/evidence/stage15.md) covers a processor outage, Redis restart, application receipts and workstation resource limits.
+
 ## Projects
 
 - [cicd-devsecops-kubernetes-pipeline](https://github.com/taofeekaoyusuf/cicd-devsecops-kubernetes-pipeline)
